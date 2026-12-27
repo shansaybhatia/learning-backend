@@ -1,6 +1,6 @@
 import dotenv from "dotenv";
-// require("dotenv").config({ path: "./env" });
 import connectDB from "./db/index.js";
+import { app } from "./app.js";
 
 dotenv.config({
   path: "./.env",
@@ -16,6 +16,7 @@ connectDB()
   });
 
 /*
+// require("dotenv").config({ path: "./env" });
 import express from "express";
 const app = express();
 (async () => {
